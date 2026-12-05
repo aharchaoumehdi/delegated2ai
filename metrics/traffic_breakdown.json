@@ -1,0 +1,134 @@
+[
+ {
+  "dimension": "page",
+  "value": "/",
+  "pageviews": 50,
+  "visits": 40
+ },
+ {
+  "dimension": "page",
+  "value": "/category/daily-life/",
+  "pageviews": 30,
+  "visits": 30
+ },
+ {
+  "dimension": "page",
+  "value": "/recent/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "page",
+  "value": "/use-case/six-n8n-ai-agents-replace-50-hours-of-manual-work-a-week/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "page",
+  "value": "/feed/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "page",
+  "value": "/topics/",
+  "pageviews": 10,
+  "visits": 0
+ },
+ {
+  "dimension": "referrer",
+  "value": "Direct or unknown",
+  "pageviews": 110,
+  "visits": 90
+ },
+ {
+  "dimension": "referrer",
+  "value": "wx.mail.qq.com",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "country",
+  "value": "US",
+  "pageviews": 50,
+  "visits": 50
+ },
+ {
+  "dimension": "country",
+  "value": "SA",
+  "pageviews": 10,
+  "visits": 0
+ },
+ {
+  "dimension": "country",
+  "value": "FI",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "country",
+  "value": "CN",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "country",
+  "value": "BR",
+  "pageviews": 10,
+  "visits": 0
+ },
+ {
+  "dimension": "country",
+  "value": "GB",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "country",
+  "value": "JP",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "country",
+  "value": "ET",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "device",
+  "value": "desktop",
+  "pageviews": 80,
+  "visits": 70
+ },
+ {
+  "dimension": "device",
+  "value": "mobile",
+  "pageviews": 40,
+  "visits": 30
+ },
+ {
+  "dimension": "browser",
+  "value": "Chrome",
+  "pageviews": 50,
+  "visits": 50
+ },
+ {
+  "dimension": "browser",
+  "value": "Edge",
+  "pageviews": 30,
+  "visits": 20
+ },
+ {
+  "dimension": "browser",
+  "value": "MobileSafari",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "dimension": "browser",
+  "value": "ChromeMobile",
+  "pageviews": 20,
+  "visits": 10
+ }
+]

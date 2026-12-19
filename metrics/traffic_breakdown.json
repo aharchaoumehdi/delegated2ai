@@ -1,0 +1,92 @@
+[
+ {
+  "dimension": "page",
+  "value": "/",
+  "pageviews": 30,
+  "visits": 30
+ },
+ {
+  "dimension": "page",
+  "value": "/category/daily-life/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "dimension": "page",
+  "value": "/submit/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "page",
+  "value": "/topics/",
+  "pageviews": 10,
+  "visits": 0
+ },
+ {
+  "dimension": "page",
+  "value": "/use-case/make-your-agent-ask-before-it-spends-money/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "referrer",
+  "value": "Direct or unknown",
+  "pageviews": 80,
+  "visits": 70
+ },
+ {
+  "dimension": "country",
+  "value": "US",
+  "pageviews": 50,
+  "visits": 50
+ },
+ {
+  "dimension": "country",
+  "value": "JP",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "dimension": "country",
+  "value": "SA",
+  "pageviews": 10,
+  "visits": 0
+ },
+ {
+  "dimension": "device",
+  "value": "desktop",
+  "pageviews": 60,
+  "visits": 60
+ },
+ {
+  "dimension": "device",
+  "value": "mobile",
+  "pageviews": 20,
+  "visits": 10
+ },
+ {
+  "dimension": "browser",
+  "value": "Chrome",
+  "pageviews": 40,
+  "visits": 40
+ },
+ {
+  "dimension": "browser",
+  "value": "ChromeMobile",
+  "pageviews": 20,
+  "visits": 10
+ },
+ {
+  "dimension": "browser",
+  "value": "Unknown",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "browser",
+  "value": "ChromeDerivative",
+  "pageviews": 10,
+  "visits": 10
+ }
+]

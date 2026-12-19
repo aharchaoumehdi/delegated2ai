@@ -1,0 +1,38 @@
+[
+ {
+  "check": "Home page",
+  "ok": true,
+  "detail": "183 ms",
+  "ms": 183
+ },
+ {
+  "check": "RSS feed",
+  "ok": true,
+  "detail": "101 ms",
+  "ms": 101
+ },
+ {
+  "check": "Sitemap",
+  "ok": true,
+  "detail": "90 ms",
+  "ms": 90
+ },
+ {
+  "check": "Votes and sign-ups service",
+  "ok": true,
+  "detail": "282 ms",
+  "ms": 282
+ },
+ {
+  "check": "Daily update (last run)",
+  "ok": false,
+  "detail": "failure · 2026-12-19 12:28 UTC",
+  "ms": null
+ },
+ {
+  "check": "Votes service deploy (last run)",
+  "ok": true,
+  "detail": "success · 2026-10-18 13:26 UTC",
+  "ms": null
+ }
+]

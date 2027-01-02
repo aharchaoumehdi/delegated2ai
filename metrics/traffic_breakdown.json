@@ -1,0 +1,74 @@
+[
+ {
+  "dimension": "page",
+  "value": "/",
+  "pageviews": 40,
+  "visits": 40
+ },
+ {
+  "dimension": "page",
+  "value": "/submit/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "page",
+  "value": "/new/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "page",
+  "value": "/use-case/make-your-agent-ask-before-it-spends-money/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "referrer",
+  "value": "Direct or unknown",
+  "pageviews": 70,
+  "visits": 70
+ },
+ {
+  "dimension": "country",
+  "value": "US",
+  "pageviews": 50,
+  "visits": 50
+ },
+ {
+  "dimension": "country",
+  "value": "JP",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "country",
+  "value": "VE",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "device",
+  "value": "desktop",
+  "pageviews": 70,
+  "visits": 70
+ },
+ {
+  "dimension": "browser",
+  "value": "Chrome",
+  "pageviews": 50,
+  "visits": 50
+ },
+ {
+  "dimension": "browser",
+  "value": "Unknown",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "dimension": "browser",
+  "value": "ChromeDerivative",
+  "pageviews": 10,
+  "visits": 10
+ }
+]
